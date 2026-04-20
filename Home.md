@@ -2,14 +2,14 @@
 
 **Production-ready smart contract security platform with 21 integrated analyzers**
 
-> One command. Zero false positives. Client-ready deliverables.
+> One command. Noise-free results. Client-ready deliverables.
 
 ---
 
 ## Key Highlights
 
 - **21 Integrated Analyzers** — From heuristic patterns to AI-powered RAG enrichment, covering both EVM (Solidity) and Solana (Rust/Anchor)
-- **Zero False Positives** — Configurable suppressions, per-rule severity overrides, and expiry-based accepted risks
+- **Noise-Free Results** — Configurable suppressions, per-rule severity overrides, and expiry-based accepted risks
 - **Professional Reports** — Risk-scored HTML/Markdown/SARIF reports with remediation steps and CWE mappings
 - **3 Execution Profiles** — PR Mode (fast CI gates), Audit Mode (comprehensive), Bounty Mode (maximum coverage)
 
