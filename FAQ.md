@@ -1,12 +1,12 @@
 # Frequently Asked Questions
 
-Common questions about Sentinel Engine installation, usage, licensing, and troubleshooting.
+Common questions about Garrison Engine installation, usage, licensing, and troubleshooting.
 
 ---
 
 ## General Questions
 
-### Is Sentinel Engine free?
+### Is Garrison Engine free?
 
 **Yes!** The Community tier is completely free and includes 14 analyzers:
 - Heuristic Scanner (31 EVM rules)
@@ -75,7 +75,7 @@ Common causes:
 - **Network timeout** — Try building with `--no-cache`
 
 ```bash
-docker build -t sentinel-engine --no-cache .
+docker build -t garrison-engine --no-cache .
 ```
 
 ---
@@ -128,7 +128,7 @@ docker logs $(docker ps -lq)
 
 Use PowerShell syntax:
 ```powershell
-docker run --rm -v ${PWD}:/scan sentinel-engine --target /scan
+docker run --rm -v ${PWD}:/scan garrison-engine --target /scan
 ```
 
 ### Out of memory during analysis
@@ -143,8 +143,8 @@ Increase Docker memory limit in Docker Desktop settings (recommended: 4GB+)
 
 **Method 1:** Environment variable
 ```bash
-export SENTINEL_PRO_LICENSE=your-key-here
-sentinel-engine --target ./contracts --rag
+export GARRISON_PRO_LICENSE=your-key-here
+garrison-engine --target ./contracts --rag
 ```
 
 **Method 2:** Configuration file
@@ -160,14 +160,14 @@ key = "your-key-here"
 - Check for typos in the license key
 - Ensure the key hasn't expired
 - Verify you haven't exceeded machine activation limits
-- Contact support@sentinel-engine.io
+- Contact support@garrisonsec.com
 
 ### How do I deactivate a machine?
 
-1. Log into app.sentinel-engine.io
+1. Log into app.garrisonsec.com
 2. Go to "License Management"
 3. Click "Deactivate" next to the machine
-4. Or email support@sentinel-engine.io
+4. Or email support@garrisonsec.com
 
 ### Can I use my license on multiple machines?
 
@@ -195,7 +195,7 @@ The software reverts to Community tier. Pro features will display an upgrade pro
 
 10 MB per upload. For larger projects, use the CLI:
 ```bash
-sentinel-engine --target ./large-project --report
+garrison-engine --target ./large-project --report
 ```
 
 ### Where are my reports stored?
@@ -218,7 +218,7 @@ Yes. Uploaded code is:
 
 1. **Use PR Mode** for quick checks:
    ```bash
-   sentinel-engine --target ./contracts --config sentinel-pr.toml
+   garrison-engine --target ./contracts --config garrison-pr.toml
    ```
 
 2. **Exclude test files:**
@@ -239,7 +239,7 @@ Yes. Uploaded code is:
 4. **Run in parallel** (for CI/CD):
    ```yaml
    jobs:
-     sentinel:
+     garrison:
        strategy:
          matrix:
            shard: [1, 2, 3, 4]
@@ -263,24 +263,24 @@ name: Security Scan
 on: [pull_request]
 
 jobs:
-  sentinel:
+  garrison:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - name: Install Sentinel Engine
-        run: pip install sentinel-engine
+      - name: Install Garrison Engine
+        run: pip install garrison-engine
       - name: Run PR Check
-        run: sentinel-engine --target ./contracts --config sentinel-pr.toml
+        run: garrison-engine --target ./contracts --config garrison-pr.toml
 ```
 
 ### GitLab CI example
 
 ```yaml
-sentinel-scan:
+garrison-scan:
   image: python:3.11
   script:
-    - pip install sentinel-engine
-    - sentinel-engine --target ./contracts --config sentinel-pr.toml
+    - pip install garrison-engine
+    - garrison-engine --target ./contracts --config garrison-pr.toml
   only:
     - merge_requests
 ```
@@ -299,7 +299,7 @@ fail_on_severity = "HIGH"  # Fail on HIGH and CRITICAL
 ### How do I generate HTML reports?
 
 ```bash
-sentinel-engine --target ./contracts --report
+garrison-engine --target ./contracts --report
 ```
 
 HTML reports require Developer tier or higher.
@@ -336,7 +336,7 @@ See [[Contributing]] for the step-by-step guide. In brief:
 
 ### How do I create a plugin?
 
-See [[Plugin-Development]] for the full guide. Create a file in `.sentinel/plugins/` with a `register()` function.
+See [[Plugin-Development]] for the full guide. Create a file in `.garrison/plugins/` with a `register()` function.
 
 ### Running tests
 
@@ -362,16 +362,16 @@ pytest tests/test_heuristic_scanner.py  # Specific file
 
 | Tier | Support |
 |------|---------|
-| Community | [GitHub Issues](https://github.com/RunTimeAdmin/sentinel-engine/issues) |
-| Developer | Email: support@sentinel-engine.io |
+| Community | [GitHub Issues](https://github.com/RunTimeAdmin/garrison-engine/issues) |
+| Developer | Email: support@garrisonsec.com |
 | Pro | Priority Email (24hr response) |
 | Team | Dedicated Slack/Discord |
 | Enterprise | Customer Success Manager |
 
 ### Contact
 
-**Email:** support@sentinel-engine.io  
-**Website:** https://sentinel-engine.io
+**Email:** support@garrisonsec.com  
+**Website:** https://garrisonsec.com
 
 ---
 

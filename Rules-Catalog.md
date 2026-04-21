@@ -1,6 +1,6 @@
 # Security Rules Catalog
 
-Sentinel Engine detects vulnerabilities through two complementary rule sets:
+Garrison Engine detects vulnerabilities through two complementary rule sets:
 
 - **31 EVM heuristic rules** — pattern-based checks for Solidity smart contracts (Community tier - FREE)
 - **35 Solana rules** — pattern-based checks for Rust/Anchor Solana programs (Developer tier+)
@@ -157,7 +157,7 @@ The 35 Solana/Anchor rules require **Developer tier** or higher.
 
 ## Bug Bounty Payout Reference
 
-The following table shows typical bounty ranges for high-value vulnerability patterns that Sentinel Engine detects. Based on Immunefi and Code4rena payout data.
+The following table shows typical bounty ranges for high-value vulnerability patterns that Garrison Engine detects. Based on Immunefi and Code4rena payout data.
 
 | Pattern | Rule ID | Typical Bounty Range |
 |---------|---------|---------------------|
@@ -176,7 +176,7 @@ The following table shows typical bounty ranges for high-value vulnerability pat
 
 ## Slither Detector Categories
 
-Slither detectors are organized by category. Sentinel Engine filters Slither results based on the `[static_analysis.slither]` and `[red_team]` config sections.
+Slither detectors are organized by category. Garrison Engine filters Slither results based on the `[static_analysis.slither]` and `[red_team]` config sections.
 
 | Category | Description | Example Detectors |
 |----------|-------------|-------------------|
@@ -190,7 +190,7 @@ Slither detectors are organized by category. Sentinel Engine filters Slither res
 | Optimization | Gas optimization opportunities | Various |
 | Informational | Code quality / best practices | `naming-convention`, `redundant-statements` |
 
-Configure Slither filtering in `sentinel.toml`:
+Configure Slither filtering in `garrison.toml`:
 
 ```toml
 [static_analysis.slither]

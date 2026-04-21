@@ -1,6 +1,6 @@
 # Security and Licensing
 
-This page covers Sentinel Engine's security policy, vulnerability reporting procedures, and licensing information.
+This page covers Garrison Engine's security policy, vulnerability reporting procedures, and licensing information.
 
 ---
 
@@ -15,11 +15,11 @@ This page covers Sentinel Engine's security policy, vulnerability reporting proc
 
 ### Reporting a Vulnerability
 
-If you discover a security vulnerability in Sentinel Engine, please report it responsibly.
+If you discover a security vulnerability in Garrison Engine, please report it responsibly.
 
 **Do NOT open a public GitHub issue for security vulnerabilities.**
 
-Instead, please email us at: **support@sentinel-engine.io**
+Instead, please email us at: **support@garrisonsec.com**
 
 ### What to Include
 
@@ -40,9 +40,9 @@ Instead, please email us at: **support@sentinel-engine.io**
 ### Scope
 
 The following are in scope:
-- Sentinel Engine core analyzers and scanning logic
+- Garrison Engine core analyzers and scanning logic
 - License validation and key management
-- Web application (app.sentinel-engine.io)
+- Web application (app.garrisonsec.com)
 - CLI tools and report generation
 
 The following are out of scope:
@@ -60,7 +60,7 @@ We appreciate responsible disclosure and will credit reporters in our release no
 
 ### 5-Tier Overview
 
-Sentinel Engine uses a dual-license model:
+Garrison Engine uses a dual-license model:
 
 | Tier | License | Features |
 |------|---------|----------|
@@ -118,7 +118,7 @@ Licensee shall not:
 
 #### Developer Tier ($49/month or $490/year)
 
-- **Web Application** — Access to app.sentinel-engine.io for up to 5 scans per month
+- **Web Application** — Access to app.garrisonsec.com for up to 5 scans per month
 - **Solana Analyzer** — 35 Rust/Anchor security pattern detectors, IDL constraint validation, CPI flow tracing
 - **Branded HTML/SARIF Reports** — Professional branded reports with risk scoring and remediation steps
 
@@ -136,7 +136,7 @@ Includes all Developer tier features plus:
 Includes all Pro tier features plus:
 - **Multiple Seats** — License key valid for up to 10 team members
 - **Shared Workspace** — Collaborative audit workspace with shared configurations
-- **API Access** — Programmatic access to Sentinel Engine audit APIs
+- **API Access** — Programmatic access to Garrison Engine audit APIs
 
 #### Enterprise Tier (Custom pricing)
 
@@ -155,8 +155,8 @@ Includes all features:
 
 For licensing questions or support:
 
-**Email:** support@sentinel-engine.io  
-**Website:** https://sentinel-engine.io
+**Email:** support@garrisonsec.com  
+**Website:** https://garrisonsec.com
 
 ---
 

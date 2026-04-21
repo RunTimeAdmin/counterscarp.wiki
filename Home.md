@@ -1,4 +1,4 @@
-# Sentinel Engine
+# Garrison Engine
 
 **Production-ready smart contract security platform with 21 integrated analyzers**
 
@@ -18,13 +18,13 @@
 ## Quick Install
 
 ```bash
-pip install sentinel-engine
+pip install garrison-engine
 ```
 
 Optional extras:
 ```bash
-pip install "sentinel-engine[web]"   # Web UI support
-pip install "sentinel-engine[ai]"    # AI/RAG features
+pip install "garrison-engine[web]"   # Web UI support
+pip install "garrison-engine[ai]"    # AI/RAG features
 ```
 
 ---
@@ -46,7 +46,7 @@ pip install "sentinel-engine[ai]"    # AI/RAG features
 | Machine Activations | — | 1 | 3 | 10 | Unlimited |
 | Support | GitHub | Email | Priority (24hr) | Dedicated | CSM |
 
-See full pricing at https://app.sentinel-engine.io/pricing
+See full pricing at https://app.garrisonsec.com/pricing
 
 ---
 
@@ -56,7 +56,7 @@ See full pricing at https://app.sentinel-engine.io/pricing
 |------|-------------|
 | [[Getting Started\|Getting-Started]] | Installation, first audit, and pro license activation |
 | [[CLI Reference\|CLI-Reference]] | All commands, flags, profiles, and exit codes |
-| [[Configuration]] | Complete sentinel.toml reference with examples |
+| [[Configuration]] | Complete garrison.toml reference with examples |
 | [[Web App Guide\|Web-App-Guide]] | Using the web UI for browser-based audits |
 | [[Deployment]] | Production server setup with nginx + SSL |
 | [[Report Formats\|Report-Formats]] | HTML, Markdown, SARIF, and JSON output details |
@@ -72,12 +72,12 @@ See full pricing at https://app.sentinel-engine.io/pricing
 
 ## Quick Links
 
-- [GitHub Repository](https://github.com/RunTimeAdmin/sentinel-engine)
-- [PyPI Package](https://pypi.org/project/sentinel-engine/)
-- [Web App](https://app.sentinel-engine.io)
-- [Website](https://sentinel-engine.io)
+- [GitHub Repository](https://github.com/RunTimeAdmin/garrison-engine)
+- [PyPI Package](https://pypi.org/project/garrison-engine/)
+- [Web App](https://app.garrisonsec.com)
+- [Website](https://garrisonsec.com)
 
 ---
 
 **Version:** 3.1.0  
-**Support:** support@sentinel-engine.io
+**Support:** support@garrisonsec.com

@@ -1,12 +1,12 @@
 # Web Application Guide
 
-> **Live Demo:** [https://app.sentinel-engine.io](https://app.sentinel-engine.io) — Official beta instance
+> **Live Demo:** [https://app.garrisonsec.com](https://app.garrisonsec.com) — Official beta instance
 
 ---
 
 ## Overview
 
-The Sentinel Engine web application provides a browser-based interface for running security audits on smart contracts. Upload `.sol` or `.rs` files, run a full analysis pipeline, and view results with risk scoring, severity breakdowns, and AI-powered insights — all without the CLI.
+The Garrison Engine web application provides a browser-based interface for running security audits on smart contracts. Upload `.sol` or `.rs` files, run a full analysis pipeline, and view results with risk scoring, severity breakdowns, and AI-powered insights — all without the CLI.
 
 The web app is built with FastAPI and runs on uvicorn, supporting both local development and production deployment behind nginx.
 
@@ -17,7 +17,7 @@ The web app is built with FastAPI and runs on uvicorn, supporting both local dev
 ### Local Development
 
 ```bash
-pip install "sentinel-engine[web]"
+pip install "garrison-engine[web]"
 uvicorn webapp.main:app --reload --port 8001
 ```
 
@@ -25,7 +25,7 @@ Open **http://localhost:8001** in your browser.
 
 ### Production (Official Beta)
 
-The official beta instance is available at **https://app.sentinel-engine.io**.
+The official beta instance is available at **https://app.garrisonsec.com**.
 
 This is the live production deployment where you can:
 - Upload and audit smart contracts without any local installation
@@ -104,7 +104,7 @@ When the AI Audit Copilot is available, it provides:
 - **Remediation guidance** — Suggests fixes based on historical patterns
 - **Context enrichment** — Adds relevant references and CWE classifications
 
-**Note:** The AI Copilot uses local sentence-transformers embeddings by default. No API keys are required. Install with `pip install "sentinel-engine[ai]"`.
+**Note:** The AI Copilot uses local sentence-transformers embeddings by default. No API keys are required. Install with `pip install "garrison-engine[ai]"`.
 
 ---
 
@@ -136,7 +136,7 @@ Access the attack graph at: `/results/{audit_id}/attack-graph`
 
 The attack graph is generated automatically when findings are detected. If no findings exist, the graph is skipped.
 
-**Configuration:** Attack graph behavior can be customized in `sentinel.toml` under the `[visualization]` section. See the [[Configuration]] guide for details.
+**Configuration:** Attack graph behavior can be customized in `garrison.toml` under the `[visualization]` section. See the [[Configuration]] guide for details.
 
 ---
 
@@ -150,18 +150,18 @@ The web app supports configuration of external API keys through the settings int
 |----------|-------------|
 | `OPENAI_API_KEY` | OpenAI API key for GPT-4 powered exploit generation |
 | `ANTHROPIC_API_KEY` | Anthropic API key for Claude integration |
-| `SENTINEL_PRO_LICENSE` | Pro license key for unlocking premium features |
+| `GARRISON_PRO_LICENSE` | Pro license key for unlocking premium features |
 
 ### Configuration File
 
-API keys can also be configured in `sentinel.toml`:
+API keys can also be configured in `garrison.toml`:
 
 ```toml
 [ai]
 llm_backend = "openai"  # or "anthropic"
 
 [license]
-key = "SE-PRO-XXXXXXXXXXXX"
+key = "GE-PRO-XXXXXXXXXXXX"
 ```
 
 ---
@@ -259,4 +259,4 @@ Health check endpoint.
 
 ---
 
-*Sentinel Security Engine • sentinel-engine.io*
+*Garrison Security Engine • garrisonsec.com*

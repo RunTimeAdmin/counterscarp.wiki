@@ -1,6 +1,6 @@
-# Getting Started with Sentinel Engine
+# Getting Started with Garrison Engine
 
-> **Try it online:** [https://app.sentinel-engine.io](https://app.sentinel-engine.io) — Run audits in your browser, no installation required.
+> **Try it online:** [https://app.garrisonsec.com](https://app.garrisonsec.com) — Run audits in your browser, no installation required.
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### PyPI Package
 
-Sentinel Engine is available on PyPI: [https://pypi.org/project/sentinel-engine/](https://pypi.org/project/sentinel-engine/)
+Garrison Engine is available on PyPI: [https://pypi.org/project/garrison-engine/](https://pypi.org/project/garrison-engine/)
 
 **Requirements:**
 - Python 3.10+ (3.10, 3.11, or 3.12)
@@ -17,44 +17,44 @@ Sentinel Engine is available on PyPI: [https://pypi.org/project/sentinel-engine/
 ### Core Installation
 
 ```bash
-pip install sentinel-engine
+pip install garrison-engine
 ```
 
 ### Installation with Optional Features
 
 ```bash
 # Web UI (FastAPI + uvicorn)
-pip install "sentinel-engine[web]"
+pip install "garrison-engine[web]"
 
 # AI/RAG enrichment (local embeddings, no API needed)
-pip install "sentinel-engine[ai]"
+pip install "garrison-engine[ai]"
 
 # Everything at once
-pip install "sentinel-engine[web,ai]"
+pip install "garrison-engine[web,ai]"
 
 # Development dependencies (pytest, mypy, benchmarks)
-pip install "sentinel-engine[dev]"
+pip install "garrison-engine[dev]"
 ```
 
 ### Docker Installation
 
 ```bash
 # Build image
-docker build -t sentinel-engine .
+docker build -t garrison-engine .
 
 # Run audit
-docker run --rm -v $(pwd):/scan sentinel-engine --target /scan
+docker run --rm -v $(pwd):/scan garrison-engine --target /scan
 ```
 
 ### Verify Installation
 
 ```bash
-sentinel --help
+garrison --help
 # or
-sentinel-engine --help
+garrison-engine --help
 ```
 
-**Tip:** The `sentinel` and `sentinel-engine` commands are interchangeable aliases.
+**Tip:** The `garrison` and `garrison-engine` commands are interchangeable aliases.
 
 ---
 
@@ -97,7 +97,7 @@ foundryup
 ### 1. Scan a Solidity project
 
 ```bash
-sentinel --target ./contracts
+garrison --target ./contracts
 ```
 
 This runs the default pipeline: heuristic pattern scan + Slither static analysis + supply chain check.
@@ -105,7 +105,7 @@ This runs the default pipeline: heuristic pattern scan + Slither static analysis
 ### 2. Generate a professional report
 
 ```bash
-sentinel --target ./contracts --report --project-name "MyProtocol"
+garrison --target ./contracts --report --project-name "MyProtocol"
 ```
 
 This produces both an HTML and Markdown audit report with risk scoring.
@@ -113,10 +113,10 @@ This produces both an HTML and Markdown audit report with risk scoring.
 ### 3. Use a config file
 
 ```bash
-sentinel --target ./contracts --config sentinel.toml
+garrison --target ./contracts --config garrison.toml
 ```
 
-Create a `sentinel.toml` in your project root to customize rules, suppressions, and analysis behavior. See the [[Configuration]] guide for the full reference.
+Create a `garrison.toml` in your project root to customize rules, suppressions, and analysis behavior. See the [[Configuration]] guide for the full reference.
 
 ### Minimal Config Example
 
@@ -162,23 +162,23 @@ enabled = true
 
 ## Pro License Activation
 
-Sentinel Engine ships with both free and pro features in a single package. Pro features require a valid license key to unlock.
+Garrison Engine ships with both free and pro features in a single package. Pro features require a valid license key to unlock.
 
 ### Setting Your License Key
 
 **Option 1: Environment variable**
 
 ```bash
-export SENTINEL_PRO_LICENSE=SE-PRO-XXXXXXXXXXXX
+export GARRISON_PRO_LICENSE=GE-PRO-XXXXXXXXXXXX
 ```
 
 **Option 2: Configuration file**
 
-Add a `[license]` section to your `sentinel.toml`:
+Add a `[license]` section to your `garrison.toml`:
 
 ```toml
 [license]
-key = "SE-PRO-XXXXXXXXXXXX"
+key = "GE-PRO-XXXXXXXXXXXX"
 ```
 
 The environment variable takes priority over the config file.
@@ -187,20 +187,20 @@ The environment variable takes priority over the config file.
 
 ## Tier Overview
 
-Sentinel Engine offers five license tiers:
+Garrison Engine offers five license tiers:
 
 | Tier | Price | Key Prefix | Features |
 |------|-------|------------|----------|
 | **Community** | Free | — | Core heuristic scanner, Slither, basic reports (Markdown/JSON), CLI |
-| **Developer** | $49/mo | `SE-DEV-xxx` | Web app, Solana Analyzer, HTML/SARIF reports |
-| **Pro** | $149/mo | `SE-PRO-xxx` | AI Copilot, Attack Graph, Exploit PoC, Time-Travel, Fingerprinting |
-| **Team** | $399/mo | `SE-TEAM-xxx` | 10 seats, shared workspace, API access |
-| **Enterprise** | Custom | `SE-ENT-xxx` | Unlimited seats, custom integrations, priority support |
+| **Developer** | $49/mo | `GE-DEV-xxx` | Web app, Solana Analyzer, HTML/SARIF reports |
+| **Pro** | $149/mo | `GE-PRO-xxx` | AI Copilot, Attack Graph, Exploit PoC, Time-Travel, Fingerprinting |
+| **Team** | $399/mo | `GE-TEAM-xxx` | 10 seats, shared workspace, API access |
+| **Enterprise** | Custom | `GE-ENT-xxx` | Unlimited seats, custom integrations, priority support |
 
 ### Tier Features
 
 **Developer tier** unlocks:
-- **Web App** — Full web-based audit interface at app.sentinel-engine.io
+- **Web App** — Full web-based audit interface at app.garrisonsec.com
 - **Solana Analyzer** — 35 Rust/Anchor security patterns with IDL validation
 - **Branded HTML/SARIF Reports** — Professional branded audit report output
 
@@ -218,7 +218,7 @@ Sentinel Engine offers five license tiers:
 
 ### Getting a License
 
-Visit [app.sentinel-engine.io/pricing](https://app.sentinel-engine.io/pricing) to purchase a Developer, Pro, Team, or Enterprise license.
+Visit [app.garrisonsec.com/pricing](https://app.garrisonsec.com/pricing) to purchase a Developer, Pro, Team, or Enterprise license.
 
 ---
 
@@ -227,10 +227,10 @@ Visit [app.sentinel-engine.io/pricing](https://app.sentinel-engine.io/pricing) t
 | Guide | Description |
 |-------|-------------|
 | [[CLI Reference\|CLI-Reference]] | All commands, flags, profiles, and exit codes |
-| [[Configuration]] | Full sentinel.toml reference with examples |
+| [[Configuration]] | Full garrison.toml reference with examples |
 | [[Web App Guide\|Web-App-Guide]] | Web UI features and API endpoints |
 | [[Deployment]] | Production server setup with nginx + SSL |
 
 ---
 
-*Sentinel Security Engine • sentinel-engine.io*
+*Garrison Security Engine • garrisonsec.com*

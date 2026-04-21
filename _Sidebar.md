@@ -1,4 +1,4 @@
-**Sentinel Engine Wiki**
+**Garrison Engine Wiki**
 
 * [[Home]]
 * [[Getting Started|Getting-Started]]
@@ -16,4 +16,4 @@
 * [[FAQ & Troubleshooting|FAQ]]
 
 ---
-[GitHub Repo](https://github.com/RunTimeAdmin/sentinel-engine) | [Web App](https://app.sentinel-engine.io) | [PyPI](https://pypi.org/project/sentinel-engine/)
+[GitHub Repo](https://github.com/RunTimeAdmin/garrison-engine) | [Web App](https://app.garrisonsec.com) | [PyPI](https://pypi.org/project/garrison-engine/)
