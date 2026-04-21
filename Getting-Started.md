@@ -1,6 +1,6 @@
-# Getting Started with Garrison Engine
+# Getting Started with Counterscarp Engine
 
-> **Try it online:** [https://app.garrisonsec.com](https://app.garrisonsec.com) — Run audits in your browser, no installation required.
+> **Try it online:** [https://app.counterscarp.io](https://app.counterscarp.io) — Run audits in your browser, no installation required.
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### PyPI Package
 
-Garrison Engine is available on PyPI: [https://pypi.org/project/garrison-engine/](https://pypi.org/project/garrison-engine/)
+Counterscarp Engine is available on PyPI: [https://pypi.org/project/counterscarp-engine/](https://pypi.org/project/counterscarp-engine/)
 
 **Requirements:**
 - Python 3.10+ (3.10, 3.11, or 3.12)
@@ -17,44 +17,44 @@ Garrison Engine is available on PyPI: [https://pypi.org/project/garrison-engine/
 ### Core Installation
 
 ```bash
-pip install garrison-engine
+pip install counterscarp-engine
 ```
 
 ### Installation with Optional Features
 
 ```bash
 # Web UI (FastAPI + uvicorn)
-pip install "garrison-engine[web]"
+pip install "counterscarp-engine[web]"
 
 # AI/RAG enrichment (local embeddings, no API needed)
-pip install "garrison-engine[ai]"
+pip install "counterscarp-engine[ai]"
 
 # Everything at once
-pip install "garrison-engine[web,ai]"
+pip install "counterscarp-engine[web,ai]"
 
 # Development dependencies (pytest, mypy, benchmarks)
-pip install "garrison-engine[dev]"
+pip install "counterscarp-engine[dev]"
 ```
 
 ### Docker Installation
 
 ```bash
 # Build image
-docker build -t garrison-engine .
+docker build -t counterscarp-engine .
 
 # Run audit
-docker run --rm -v $(pwd):/scan garrison-engine --target /scan
+docker run --rm -v $(pwd):/scan counterscarp-engine --target /scan
 ```
 
 ### Verify Installation
 
 ```bash
-garrison --help
+counterscarp --help
 # or
-garrison-engine --help
+counterscarp-engine --help
 ```
 
-**Tip:** The `garrison` and `garrison-engine` commands are interchangeable aliases.
+**Tip:** The `counterscarp` and `counterscarp-engine` commands are interchangeable aliases.
 
 ---
 
@@ -97,7 +97,7 @@ foundryup
 ### 1. Scan a Solidity project
 
 ```bash
-garrison --target ./contracts
+counterscarp --target ./contracts
 ```
 
 This runs the default pipeline: heuristic pattern scan + Slither static analysis + supply chain check.
@@ -105,7 +105,7 @@ This runs the default pipeline: heuristic pattern scan + Slither static analysis
 ### 2. Generate a professional report
 
 ```bash
-garrison --target ./contracts --report --project-name "MyProtocol"
+counterscarp --target ./contracts --report --project-name "MyProtocol"
 ```
 
 This produces both an HTML and Markdown audit report with risk scoring.
@@ -113,10 +113,10 @@ This produces both an HTML and Markdown audit report with risk scoring.
 ### 3. Use a config file
 
 ```bash
-garrison --target ./contracts --config garrison.toml
+counterscarp --target ./contracts --config counterscarp.toml
 ```
 
-Create a `garrison.toml` in your project root to customize rules, suppressions, and analysis behavior. See the [[Configuration]] guide for the full reference.
+Create a `counterscarp.toml` in your project root to customize rules, suppressions, and analysis behavior. See the [[Configuration]] guide for the full reference.
 
 ### Minimal Config Example
 
@@ -162,19 +162,19 @@ enabled = true
 
 ## Pro License Activation
 
-Garrison Engine ships with both free and pro features in a single package. Pro features require a valid license key to unlock.
+Counterscarp Engine ships with both free and pro features in a single package. Pro features require a valid license key to unlock.
 
 ### Setting Your License Key
 
 **Option 1: Environment variable**
 
 ```bash
-export GARRISON_PRO_LICENSE=GE-PRO-XXXXXXXXXXXX
+export COUNTERSCARP_PRO_LICENSE=GE-PRO-XXXXXXXXXXXX
 ```
 
 **Option 2: Configuration file**
 
-Add a `[license]` section to your `garrison.toml`:
+Add a `[license]` section to your `counterscarp.toml`:
 
 ```toml
 [license]
@@ -187,7 +187,7 @@ The environment variable takes priority over the config file.
 
 ## Tier Overview
 
-Garrison Engine offers five license tiers:
+Counterscarp Engine offers five license tiers:
 
 | Tier | Price | Key Prefix | Features |
 |------|-------|------------|----------|
@@ -200,7 +200,7 @@ Garrison Engine offers five license tiers:
 ### Tier Features
 
 **Developer tier** unlocks:
-- **Web App** — Full web-based audit interface at app.garrisonsec.com
+- **Web App** — Full web-based audit interface at app.counterscarp.io
 - **Solana Analyzer** — 35 Rust/Anchor security patterns with IDL validation
 - **Branded HTML/SARIF Reports** — Professional branded audit report output
 
@@ -218,7 +218,7 @@ Garrison Engine offers five license tiers:
 
 ### Getting a License
 
-Visit [app.garrisonsec.com/pricing](https://app.garrisonsec.com/pricing) to purchase a Developer, Pro, Team, or Enterprise license.
+Visit [app.counterscarp.io/pricing](https://app.counterscarp.io/pricing) to purchase a Developer, Pro, Team, or Enterprise license.
 
 ---
 
@@ -227,10 +227,10 @@ Visit [app.garrisonsec.com/pricing](https://app.garrisonsec.com/pricing) to purc
 | Guide | Description |
 |-------|-------------|
 | [[CLI Reference\|CLI-Reference]] | All commands, flags, profiles, and exit codes |
-| [[Configuration]] | Full garrison.toml reference with examples |
+| [[Configuration]] | Full counterscarp.toml reference with examples |
 | [[Web App Guide\|Web-App-Guide]] | Web UI features and API endpoints |
 | [[Deployment]] | Production server setup with nginx + SSL |
 
 ---
 
-*Garrison Security Engine • garrisonsec.com*
+*Counterscarp Engine • counterscarp.io*

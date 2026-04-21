@@ -1,4 +1,4 @@
-**Garrison Engine Wiki**
+**Counterscarp Engine Wiki**
 
 * [[Home]]
 * [[Getting Started|Getting-Started]]
@@ -16,4 +16,4 @@
 * [[FAQ & Troubleshooting|FAQ]]
 
 ---
-[GitHub Repo](https://github.com/RunTimeAdmin/garrison-engine) | [Web App](https://app.garrisonsec.com) | [PyPI](https://pypi.org/project/garrison-engine/)
+[GitHub Repo](https://github.com/RunTimeAdmin/counterscarp) | [Web App](https://app.counterscarp.io) | [PyPI](https://pypi.org/project/counterscarp-engine/)

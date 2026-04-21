@@ -1,6 +1,6 @@
 # Pricing
 
-Garrison Engine offers a 5-tier pricing structure designed to meet the needs of individual developers, professional auditors, teams, and enterprises.
+Counterscarp Engine offers a 5-tier pricing structure designed to meet the needs of individual developers, professional auditors, teams, and enterprises.
 
 ---
 
@@ -54,7 +54,7 @@ Garrison Engine offers a 5-tier pricing structure designed to meet the needs of 
 **Machine Activations:** 1
 
 **Includes everything in Community, plus:**
-- **Web App Access** — 5 scans per month at app.garrisonsec.com
+- **Web App Access** — 5 scans per month at app.counterscarp.io
 - **Solana Analyzer** — 35 Rust/Anchor security patterns
 - **IDL Validator** — Anchor IDL constraint and CPI flow analysis
 - **Branded HTML Reports** — Professional reports with logo
@@ -162,10 +162,10 @@ A "Machine" is uniquely identified by a hardware fingerprint (hostname, MAC addr
 ### Managing Activations
 
 To deactivate a machine and free up a slot:
-1. Log into your account at app.garrisonsec.com
+1. Log into your account at app.counterscarp.io
 2. Go to "License Management"
 3. Click "Deactivate" next to the machine you want to remove
-4. Or contact support@garrisonsec.com
+4. Or contact contact@counterscarp.io
 
 ---
 
@@ -183,7 +183,7 @@ Save 2 months when paying annually:
 
 ## How to Purchase
 
-1. Visit [app.garrisonsec.com/pricing](https://app.garrisonsec.com/pricing)
+1. Visit [app.counterscarp.io/pricing](https://app.counterscarp.io/pricing)
 2. Select your tier
 3. Complete checkout via Stripe
 4. Receive your license key via email
@@ -196,13 +196,13 @@ Save 2 months when paying annually:
 ### Method 1: Environment Variable
 
 ```bash
-export GARRISON_PRO_LICENSE=your-key-here
-garrison-engine --target ./contracts --rag --report html
+export COUNTERSCARP_PRO_LICENSE=your-key-here
+counterscarp-engine --target ./contracts --rag --report html
 ```
 
 ### Method 2: Configuration File
 
-Add to `garrison.toml`:
+Add to `counterscarp.toml`:
 
 ```toml
 [license]
@@ -211,7 +211,7 @@ key = "your-key-here"
 
 ### Method 3: Web App
 
-Enter your license key in the web app settings at app.garrisonsec.com
+Enter your license key in the web app settings at app.counterscarp.io
 
 ---
 
@@ -223,7 +223,7 @@ We offer a full refund within 14 days of your initial purchase if you're not sat
 - Does not apply to renewals
 - Refund processed within 5 business days
 
-To request a refund, email support@garrisonsec.com with your order details.
+To request a refund, email contact@counterscarp.io with your order details.
 
 ---
 
@@ -239,7 +239,7 @@ A: The software reverts to Community tier. All Pro features will display an upgr
 A: No, license keys are personal and tied to your machine activations. Sharing violates the EULA and may result in key revocation.
 
 **Q: Do you offer educational discounts?**  
-A: Yes, contact support@garrisonsec.com with your .edu email for a 50% student discount.
+A: Yes, contact contact@counterscarp.io with your .edu email for a 50% student discount.
 
 **Q: Is there a free trial?**  
 A: The Community tier is free forever and includes 14 analyzers. Try it before upgrading.
@@ -250,8 +250,8 @@ A: The Community tier is free forever and includes 14 analyzers. Try it before u
 
 For pricing questions or custom enterprise quotes:
 
-**Email:** support@garrisonsec.com  
-**Website:** https://garrisonsec.com
+**Email:** contact@counterscarp.io  
+**Website:** https://counterscarp.io
 
 ---
 

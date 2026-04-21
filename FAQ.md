@@ -1,12 +1,12 @@
 # Frequently Asked Questions
 
-Common questions about Garrison Engine installation, usage, licensing, and troubleshooting.
+Common questions about Counterscarp Engine installation, usage, licensing, and troubleshooting.
 
 ---
 
 ## General Questions
 
-### Is Garrison Engine free?
+### Is Counterscarp Engine free?
 
 **Yes!** The Community tier is completely free and includes 14 analyzers:
 - Heuristic Scanner (31 EVM rules)
@@ -75,7 +75,7 @@ Common causes:
 - **Network timeout** — Try building with `--no-cache`
 
 ```bash
-docker build -t garrison-engine --no-cache .
+docker build -t counterscarp-engine --no-cache .
 ```
 
 ---
@@ -128,7 +128,7 @@ docker logs $(docker ps -lq)
 
 Use PowerShell syntax:
 ```powershell
-docker run --rm -v ${PWD}:/scan garrison-engine --target /scan
+docker run --rm -v ${PWD}:/scan counterscarp-engine --target /scan
 ```
 
 ### Out of memory during analysis
@@ -143,8 +143,8 @@ Increase Docker memory limit in Docker Desktop settings (recommended: 4GB+)
 
 **Method 1:** Environment variable
 ```bash
-export GARRISON_PRO_LICENSE=your-key-here
-garrison-engine --target ./contracts --rag
+export COUNTERSCARP_PRO_LICENSE=your-key-here
+counterscarp-engine --target ./contracts --rag
 ```
 
 **Method 2:** Configuration file
@@ -160,14 +160,14 @@ key = "your-key-here"
 - Check for typos in the license key
 - Ensure the key hasn't expired
 - Verify you haven't exceeded machine activation limits
-- Contact support@garrisonsec.com
+- Contact contact@counterscarp.io
 
 ### How do I deactivate a machine?
 
-1. Log into app.garrisonsec.com
+1. Log into app.counterscarp.io
 2. Go to "License Management"
 3. Click "Deactivate" next to the machine
-4. Or email support@garrisonsec.com
+4. Or email contact@counterscarp.io
 
 ### Can I use my license on multiple machines?
 
@@ -195,7 +195,7 @@ The software reverts to Community tier. Pro features will display an upgrade pro
 
 10 MB per upload. For larger projects, use the CLI:
 ```bash
-garrison-engine --target ./large-project --report
+counterscarp-engine --target ./large-project --report
 ```
 
 ### Where are my reports stored?
@@ -218,7 +218,7 @@ Yes. Uploaded code is:
 
 1. **Use PR Mode** for quick checks:
    ```bash
-   garrison-engine --target ./contracts --config garrison-pr.toml
+   counterscarp-engine --target ./contracts --config counterscarp-pr.toml
    ```
 
 2. **Exclude test files:**
@@ -239,7 +239,7 @@ Yes. Uploaded code is:
 4. **Run in parallel** (for CI/CD):
    ```yaml
    jobs:
-     garrison:
+     counterscarp:
        strategy:
          matrix:
            shard: [1, 2, 3, 4]
@@ -263,24 +263,24 @@ name: Security Scan
 on: [pull_request]
 
 jobs:
-  garrison:
+  counterscarp:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - name: Install Garrison Engine
-        run: pip install garrison-engine
+      - name: Install Counterscarp Engine
+        run: pip install counterscarp-engine
       - name: Run PR Check
-        run: garrison-engine --target ./contracts --config garrison-pr.toml
+        run: counterscarp-engine --target ./contracts --config counterscarp-pr.toml
 ```
 
 ### GitLab CI example
 
 ```yaml
-garrison-scan:
+counterscarp-scan:
   image: python:3.11
   script:
-    - pip install garrison-engine
-    - garrison-engine --target ./contracts --config garrison-pr.toml
+    - pip install counterscarp-engine
+    - counterscarp-engine --target ./contracts --config counterscarp-pr.toml
   only:
     - merge_requests
 ```
@@ -299,7 +299,7 @@ fail_on_severity = "HIGH"  # Fail on HIGH and CRITICAL
 ### How do I generate HTML reports?
 
 ```bash
-garrison-engine --target ./contracts --report
+counterscarp-engine --target ./contracts --report
 ```
 
 HTML reports require Developer tier or higher.
@@ -336,7 +336,7 @@ See [[Contributing]] for the step-by-step guide. In brief:
 
 ### How do I create a plugin?
 
-See [[Plugin-Development]] for the full guide. Create a file in `.garrison/plugins/` with a `register()` function.
+See [[Plugin-Development]] for the full guide. Create a file in `.counterscarp/plugins/` with a `register()` function.
 
 ### Running tests
 
@@ -362,16 +362,16 @@ pytest tests/test_heuristic_scanner.py  # Specific file
 
 | Tier | Support |
 |------|---------|
-| Community | [GitHub Issues](https://github.com/RunTimeAdmin/garrison-engine/issues) |
-| Developer | Email: support@garrisonsec.com |
+| Community | [GitHub Issues](https://github.com/RunTimeAdmin/counterscarp/issues) |
+| Developer | Email: contact@counterscarp.io |
 | Pro | Priority Email (24hr response) |
 | Team | Dedicated Slack/Discord |
 | Enterprise | Customer Success Manager |
 
 ### Contact
 
-**Email:** support@garrisonsec.com  
-**Website:** https://garrisonsec.com
+**Email:** contact@counterscarp.io  
+**Website:** https://counterscarp.io
 
 ---
 
