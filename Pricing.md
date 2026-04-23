@@ -8,10 +8,10 @@ Counterscarp Engine offers a 5-tier pricing structure designed to meet the needs
 
 | Feature | Community | Developer | Pro | Team | Enterprise |
 |---------|-----------|-----------|-----|------|------------|
-| **Price** | Free | $49/mo | $149/mo | $399/mo | Custom |
-| **Annual Discount** | - | 2 months free | 2 months free | 2 months free | Contact us |
+| **Price** | Free | $49/mo | $199/mo | $399/mo | Custom |
+| **Annual Discount** | - | 20% ($39/mo) | 20% ($159/mo) | 20% ($319/mo) | Contact us |
 | **Analyzers** | 14 | 16 | 21 | 21 | 21+ |
-| **Machine Activations** | - | 1 | 3 | 10 | Unlimited |
+| **Machine Activations** | - | 1 | 3 | 5 | Unlimited |
 | **Web App Scans** | - | 5/mo | Unlimited | Unlimited | Unlimited |
 | **Support** | GitHub | Email | Priority (24hr) | Dedicated | CSM |
 
@@ -67,9 +67,9 @@ Counterscarp Engine offers a 5-tier pricing structure designed to meet the needs
 
 ---
 
-### Pro ($149/month or $1,490/year)
+### Pro ($199/month or $1,908/year)
 
-**Price:** $149/month or $1,490/year (2 months free)  
+**Price:** $199/month or $1,908/year (20% annual discount)  
 **Machine Activations:** 3
 
 **Includes everything in Developer, plus:**
@@ -89,13 +89,13 @@ Counterscarp Engine offers a 5-tier pricing structure designed to meet the needs
 
 ---
 
-### Team ($399/month or $3,990/year)
+### Team ($399/month or $3,828/year)
 
-**Price:** $399/month or $3,990/year (2 months free)  
-**Machine Activations:** 10
+**Price:** $399/month or $3,828/year (20% annual discount)  
+**Machine Activations:** 5
 
 **Includes everything in Pro, plus:**
-- **10 Team Members** — Shared license for up to 10 users
+- **5 Team Members** — Shared license for up to 5 users
 - **Shared Workspace** — Collaborative audit workspace
 - **Shared Configurations** — Team-wide rule sets and templates
 - **API Access** — Programmatic access to audit APIs
@@ -154,7 +154,7 @@ Each tier includes a specific number of machine activations:
 | Community | 0 | No license key required |
 | Developer | 1 | Personal workstation |
 | Pro | 3 | Work + laptop + CI server |
-| Team | 10 | Distributed team |
+| Team | 5 | Distributed team |
 | Enterprise | Unlimited | Organization-wide |
 
 A "Machine" is uniquely identified by a hardware fingerprint (hostname, MAC address, OS). You can deactivate a machine to free up a slot for another.
@@ -171,13 +171,13 @@ To deactivate a machine and free up a slot:
 
 ## Annual Pricing Discounts
 
-Save 2 months when paying annually:
+Save 20% when paying annually:
 
 | Tier | Monthly | Annual | Savings |
 |------|---------|--------|---------|
-| Developer | $49/mo | $490/yr | $98 |
-| Pro | $149/mo | $1,490/yr | $298 |
-| Team | $399/mo | $3,990/yr | $798 |
+| Developer | $49/mo | $468/yr ($39/mo) | 20% |
+| Pro | $199/mo | $1,908/yr ($159/mo) | 20% |
+| Team | $399/mo | $3,828/yr ($319/mo) | 20% |
 
 ---
 

@@ -67,7 +67,7 @@ Counterscarp Engine uses a dual-license model:
 | **Community** | MIT | 14 free analyzers, CLI, Markdown/JSON reports |
 | **Developer** | Pro EULA | + Solana Analyzer, HTML/SARIF reports, Web App (5 scans/mo) |
 | **Pro** | Pro EULA | + AI Copilot, Attack Graphs, Exploit Generator, Time-Travel Scanner, Protocol Fingerprinting |
-| **Team** | Pro EULA | + 10 seats, shared workspace, API access |
+| **Team** | Pro EULA | + 5 seats, shared workspace, API access |
 | **Enterprise** | Custom | Unlimited everything, custom integrations |
 
 ### Pro EULA Summary
@@ -89,7 +89,7 @@ Each License Key may be activated on up to the number of Machines specified by y
 |------|---------------------|
 | Developer | 1 |
 | Pro | 3 |
-| Team | 10 |
+| Team | 5 |
 | Enterprise | Unlimited |
 
 A Machine is uniquely identified by a hardware fingerprint comprising hostname, MAC address, and operating system identifiers.
@@ -122,7 +122,7 @@ Licensee shall not:
 - **Solana Analyzer** — 35 Rust/Anchor security pattern detectors, IDL constraint validation, CPI flow tracing
 - **Branded HTML/SARIF Reports** — Professional branded reports with risk scoring and remediation steps
 
-#### Pro Tier ($149/month or $1,490/year)
+#### Pro Tier ($199/month or $1,908/year)
 
 Includes all Developer tier features plus:
 - **AI Audit Copilot** — RAG-based knowledge retrieval with LLM integration
@@ -131,10 +131,10 @@ Includes all Developer tier features plus:
 - **Time-Travel Git History Scanner** — Git-based historical vulnerability tracking
 - **Protocol Fingerprinting** — Protocol similarity detection with inherited vulnerability reporting
 
-#### Team Tier ($399/month or $3,990/year)
+#### Team Tier ($399/month or $3,828/year)
 
 Includes all Pro tier features plus:
-- **Multiple Seats** — License key valid for up to 10 team members
+- **Multiple Seats** — License key valid for up to 5 team members
 - **Shared Workspace** — Collaborative audit workspace with shared configurations
 - **API Access** — Programmatic access to Counterscarp Engine audit APIs
 

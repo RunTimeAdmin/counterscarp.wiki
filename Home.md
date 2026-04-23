@@ -31,7 +31,7 @@ pip install "counterscarp-engine[ai]"    # AI/RAG features
 
 ## Pricing Tiers
 
-| Feature | Community (Free) | Developer ($49/mo) | Pro ($149/mo) | Team ($399/mo) | Enterprise |
+| Feature | Community (Free) | Developer ($49/mo) | Pro ($199/mo) | Team ($399/mo) | Enterprise |
 |---------|-----------------|-------------------|---------------|----------------|-----------|
 | 14 Free Analyzers | Yes | Yes | Yes | Yes | Yes |
 | CLI + Markdown/JSON Reports | Yes | Yes | Yes | Yes | Yes |
@@ -43,7 +43,7 @@ pip install "counterscarp-engine[ai]"    # AI/RAG features
 | Exploit PoC Generator | — | — | Yes | Yes | Yes |
 | Time-Travel Git Scanner | — | — | Yes | Yes | Yes |
 | Protocol Fingerprinting | — | — | Yes | Yes | Yes |
-| Machine Activations | — | 1 | 3 | 10 | Unlimited |
+| Machine Activations | — | 1 | 3 | 5 | Unlimited |
 | Support | GitHub | Email | Priority (24hr) | Dedicated | CSM |
 
 See full pricing at https://app.counterscarp.io/pricing

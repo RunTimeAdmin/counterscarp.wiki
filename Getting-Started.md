@@ -193,8 +193,8 @@ Counterscarp Engine offers five license tiers:
 |------|-------|------------|----------|
 | **Community** | Free | — | Core heuristic scanner, Slither, basic reports (Markdown/JSON), CLI |
 | **Developer** | $49/mo | `GE-DEV-xxx` | Web app, Solana Analyzer, HTML/SARIF reports |
-| **Pro** | $149/mo | `GE-PRO-xxx` | AI Copilot, Attack Graph, Exploit PoC, Time-Travel, Fingerprinting |
-| **Team** | $399/mo | `GE-TEAM-xxx` | 10 seats, shared workspace, API access |
+| **Pro** | $199/mo | `GE-PRO-xxx` | AI Copilot, Attack Graph, Exploit PoC, Time-Travel, Fingerprinting |
+| **Team** | $399/mo | `GE-TEAM-xxx` | 5 seats, shared workspace, API access |
 | **Enterprise** | Custom | `GE-ENT-xxx` | Unlimited seats, custom integrations, priority support |
 
 ### Tier Features
@@ -212,7 +212,7 @@ Counterscarp Engine offers five license tiers:
 - **Protocol Fingerprinting** — Protocol similarity and inherited vulnerability detection
 
 **Team tier** unlocks (includes all Pro features):
-- **10 Seats** — Shared team access with centralized management
+- **5 Seats** — Shared team access with centralized management
 - **Shared Workspace** — Collaborative audit projects and findings
 - **API Access** — Programmatic integration with CI/CD pipelines
 
