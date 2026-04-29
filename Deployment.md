@@ -29,7 +29,7 @@ Docker is the recommended deployment method for CI environments, local developme
 
 ```bash
 cd sentinel-engine
-docker build -t counterscarp-engine:5.0.3 .
+docker build -t counterscarp-engine:5.1.0 .
 ```
 
 ### Running with docker-compose
