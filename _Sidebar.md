@@ -1,6 +1,7 @@
-**Counterscarp Engine Wiki**
+**Scarpshield Wiki (Counterscarp Engine)**
 
 * [[Home]]
+* [[Current Status|Current-Status]]
 * [[Getting Started|Getting-Started]]
 * [[CLI Reference|CLI-Reference]]
 * [[Configuration]]

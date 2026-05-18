@@ -1,4 +1,4 @@
-# Counterscarp Engine
+# Scarpshield (Counterscarp Engine)
 
 **Production-ready smart contract security platform with 21 integrated analyzers**
 
@@ -12,6 +12,14 @@
 - **Noise-Free Results** — Configurable suppressions, per-rule severity overrides, and expiry-based accepted risks
 - **Professional Reports** — Risk-scored HTML/Markdown/SARIF reports with remediation steps and CWE mappings
 - **3 Execution Profiles** — PR Mode (fast CI gates), Audit Mode (comprehensive), Bounty Mode (maximum coverage)
+
+## Current Snapshot
+
+- Docker runtime hardening is complete with a multi-stage image.
+- CI contains a container security guardrail for non-base `critical`/`high` findings.
+- Base-image CVEs are documented and tracked via allowlist policy.
+- Medusa is currently optional in runtime containers until upstream dependency risk is resolved.
+- CI validation requires active Actions billing and configured Snyk secrets.
 
 ---
 
@@ -55,6 +63,7 @@ See full pricing at https://app.counterscarp.io/pricing
 | Page | Description |
 |------|-------------|
 | [[Getting Started\|Getting-Started]] | Installation, first audit, and pro license activation |
+| [[Current Status\|Current-Status]] | Live hardening and CI guardrail status |
 | [[CLI Reference\|CLI-Reference]] | All commands, flags, profiles, and exit codes |
 | [[Configuration]] | Complete counterscarp.toml reference with examples |
 | [[Web App Guide\|Web-App-Guide]] | Using the web UI for browser-based audits |
@@ -79,5 +88,5 @@ See full pricing at https://app.counterscarp.io/pricing
 
 ---
 
-**Version:** 3.1.0  
+**Version:** 5.1.0  
 **Support:** contact@counterscarp.io
